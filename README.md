@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Twilight008
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning python 
-- 💞️ I’m looking to collaborate for python 
+- 👉 I’m looking to collaborate for python 
 - 📫 Rich me heavyrain1952@gmail.com
 
 <!---
